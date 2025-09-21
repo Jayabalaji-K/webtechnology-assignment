@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling Techniques Showcase</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        h2 {
+            color: #333;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(45deg, #ff6a00, #ffcc00);
+            padding: 40px;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .flexbox-example {
+            display: flex;
+            justify-content: space-around;
+            background-color: #eaeaea;
+            padding: 20px;
+            border-radius: 8px;
+            width: 100%;
+        }
+
+        .flexbox-example div {
+            background-color: #4CAF50;
+            padding: 20px;
+            border-radius: 8px;
+            color: white;
+        }
+
+        .responsive-image {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .responsive-image:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .flexbox-example {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CSS Styling Techniques Showcase</h1>
+</header>
+
+<section>
+    <!-- Card with Box Shadow and Hover Effect -->
+    <div class="card">
+        <h2>Hover Effect</h2>
+        <p>This card has a hover effect that scales it slightly when you move your mouse over it.</p>
+    </div>
+
+    <!-- Gradient Background -->
+    <div class="card gradient-bg">
+        <h2>Gradient Background</h2>
+        <p>This card uses a linear gradient as its background.</p>
+    </div>
+
+    <!-- Flexbox Layout -->
+    <div class="card">
+        <h2>Flexbox Layout</h2>
+        <div class="flexbox-example">
+            <div>Item 1</div>
+            <div>Item 2</div>
+            <div>Item 3</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <!-- Responsive Image -->
+    <div class="card">
+        <h2>Responsive Image</h2>
+        <img src="https://via.placeholder.com/400" alt="Placeholder" class="responsive-image">
+    </div>
+
+    <!-- Text Styling -->
+    <div class="card">
+        <h2>Text Styling</h2>
+        <p style="font-size: 1.2em; color: #ff6347; text-transform: uppercase;">This is a paragraph with custom font size, color, and text transformation.</p>
+    </div>
+</section>
+
+</body>
+</html>
